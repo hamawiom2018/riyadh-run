@@ -26,9 +26,9 @@ button:focus-visible { outline: 4px solid var(--teal); outline-offset: 3px; }
 #menu { flex-direction: column; align-items: center; justify-content: space-between; }
 h1 { margin: 3vh 0 0; font: 400 clamp(58px, 17vw, 104px)/.95 Lalezar; color: var(--gold); text-align: center; -webkit-text-stroke: 12px var(--brown); paint-order: stroke fill; filter: drop-shadow(0 6px 0 rgba(74, 40, 18, .35)); }
 #menu .foot { display: flex; flex-direction: column; align-items: center; gap: 16px; }
-#cast { display: flex; gap: 14px; pointer-events: auto; }
+#cast { display: flex; gap: min(14px, 3.4vw); pointer-events: auto; }
 #cast button { background: none; padding: 0; font-size: 23px; display: flex; flex-direction: column; align-items: center; gap: 6px; border-radius: 18px; color: var(--cream); -webkit-text-stroke: 5px var(--brown); paint-order: stroke fill; transition: transform .16s; }
-#cast img { width: 78px; height: 78px; border-radius: 50%; border: 5px solid var(--cream); background: var(--cream); box-shadow: 0 4px 0 rgba(74, 40, 18, .35); transition: border-color .16s; }
+#cast img { width: min(78px, 18.5vw); height: min(78px, 18.5vw); border-radius: 50%; border: 5px solid var(--cream); background: var(--cream); box-shadow: 0 4px 0 rgba(74, 40, 18, .35); transition: border-color .16s; }
 #cast [aria-checked=true] { transform: scale(1.12); color: var(--gold); } #cast [aria-checked=true] img { border-color: var(--gold); } #cast .wait img { animation: wait .7s infinite alternate; }
 @keyframes wait { to { opacity: .45; } }
 #best { min-height: 24px; font-size: 20px; background: rgba(255, 246, 226, .86); border-radius: 12px; padding: 5px 16px 2px; } #best:empty { visibility: hidden; }
@@ -65,7 +65,7 @@ h1 { margin: 3vh 0 0; font: 400 clamp(58px, 17vw, 104px)/.95 Lalezar; color: var
 <button id="sound" class="round" aria-label="الصوت"><svg viewBox="0 0 24 24" fill="none" stroke="#4a2812" stroke-width="2.4" stroke-linecap="round"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z" fill="#4a2812" stroke-linejoin="round"/><path class="wave" d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/><path class="mute" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
 <section id="load" class="screen"><h1 id="loadTitle">اركض يا بلال!</h1><div id="bar"></div><p id="fail" hidden></p></section>
 <section id="menu" class="screen"><h1 id="title">اركض<br>يا بلال!</h1><div class="foot"><div id="best"></div>
-<div id="cast" role="radiogroup" aria-label="من يركض؟"><button role="radio" data-id="maha"><img src="faces/maha.jpg" alt="" draggable="false">مها</button><button role="radio" data-id="bilal"><img src="faces/bilal.jpg" alt="" draggable="false">بلال</button><button role="radio" data-id="azzouz"><img src="faces/azzouz.jpg" alt="" draggable="false">عزوز</button></div>
+<div id="cast" role="radiogroup" aria-label="من يركض؟"><button role="radio" data-id="maha"><img src="faces/maha.jpg" alt="" draggable="false">مها</button><button role="radio" data-id="bilal"><img src="faces/bilal.jpg" alt="" draggable="false">بلال</button><button role="radio" data-id="azzouz"><img src="faces/azzouz.jpg" alt="" draggable="false">عزوز</button><button role="radio" data-id="eyas"><img src="faces/eyas.jpg" alt="" draggable="false">إياس</button></div>
 <button id="play" class="big">ابدأ</button></div></section>
 <section id="hud" class="screen"><div class="top"><div class="col"><div class="chip" id="starBox"><svg viewBox="0 0 24 24"><use href="#star"/></svg><span id="stars">٠</span></div><div class="chip" id="metres">٠ م</div><div id="boost"></div></div>
 <div class="col" style="align-items:flex-end"><button id="pause" class="round" aria-label="إيقاف مؤقت"><svg viewBox="0 0 24 24" fill="#4a2812"><rect x="5" y="4" width="5" height="16" rx="1.600"/><rect x="14" y="4" width="5" height="16" rx="1.600"/></svg></button><div id="hearts"><svg viewBox="0 0 24 24"><use href="#heart"/></svg><svg viewBox="0 0 24 24"><use href="#heart"/></svg><svg viewBox="0 0 24 24"><use href="#heart"/></svg></div></div></div>
